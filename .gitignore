@@ -1,0 +1,9 @@
+# secrets
+.env
+.gatorconfig.json
+
+# build artifacts
+*.exe
+gator
+blog_aggregator
+/tmp/
